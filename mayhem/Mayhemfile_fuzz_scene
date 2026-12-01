@@ -1,0 +1,9 @@
+project: savantenvs/tinybvh
+target: fuzz_scene
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_scene/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_scene @@
+    afl: true
+    timeout: 10

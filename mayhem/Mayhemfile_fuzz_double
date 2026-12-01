@@ -1,0 +1,9 @@
+project: savantenvs/tinybvh
+target: fuzz_double
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_double/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_double
+    libfuzzer: true
+    timeout: 5

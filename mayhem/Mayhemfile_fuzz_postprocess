@@ -1,0 +1,9 @@
+project: savantenvs/tinybvh
+target: fuzz_postprocess
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_postprocess/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_postprocess
+    libfuzzer: true
+    timeout: 5

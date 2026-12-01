@@ -1,0 +1,20 @@
+# tiny test object
+mtllib none.mtl
+v 0 0 0
+v 1 0 0
+v 1 1 0
+v 0 1 0
+v 0 0 1
+vt 0 0
+vt 1 0
+vt 1 1
+vn 0 0 1
+usemtl red
+f 1/1/1 2/2/1 3/3/1
+f 1 3 4
+f -1 -2 -3 -4
+f 1//1 2//1 5//1
+g group
+o object
+f 1 2 3 4 5
+l 1 2
